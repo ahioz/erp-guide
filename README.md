@@ -7,7 +7,7 @@
 | **ERP from the start** (all systems) | [PDF](00-erp-overview/English/ERP_Guide_EN.pdf) · [Read online](00-erp-overview/English/) | [PDF](00-erp-overview/Arabic/ERP_Guide_AR.pdf) · [اقرأ على الصفحة](00-erp-overview/Arabic/) |
 | **Odoo 20** (6 parts) | [Parts 1 to 6](01-odoo-20/English/) | [الأجزاء من 1 إلى 6](01-odoo-20/Arabic/) |
 | **Dynamics 365 Business Central** (6 parts) | [Parts 1 to 6](02-business-central/English/) | [الأجزاء من 1 إلى 6](02-business-central/Arabic/) |
-| SAP S/4HANA | Coming soon | قريبًا |
+| **SAP S/4HANA** (6 parts) | [Parts 1 to 6](03-sap-s4hana/English/) | [الأجزاء من 1 إلى 6](03-sap-s4hana/Arabic/) |
 | Oracle Fusion Cloud ERP | Coming soon | قريبًا |
 
 ## Start here
