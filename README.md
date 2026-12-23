@@ -8,7 +8,7 @@
 | **Odoo 20** (6 parts) | [Parts 1 to 6](01-odoo-20/English/) | [الأجزاء من 1 إلى 6](01-odoo-20/Arabic/) |
 | **Dynamics 365 Business Central** (6 parts) | [Parts 1 to 6](02-business-central/English/) | [الأجزاء من 1 إلى 6](02-business-central/Arabic/) |
 | **SAP S/4HANA** (6 parts) | [Parts 1 to 6](03-sap-s4hana/English/) | [الأجزاء من 1 إلى 6](03-sap-s4hana/Arabic/) |
-| Oracle Fusion Cloud ERP | Coming soon | قريبًا |
+| **Oracle Fusion Cloud ERP** (6 parts) | [Parts 1 to 6](04-oracle-fusion/English/) | [الأجزاء من 1 إلى 6](04-oracle-fusion/Arabic/) |
 
 ## Start here
 
